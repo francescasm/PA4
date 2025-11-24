@@ -1,0 +1,159 @@
+body{
+    background: linear-gradient(to right, palevioletred, pink, white);
+    display: grid;
+    grid-template-areas: 
+        "header"
+        "main"
+        "footer"
+    ;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto, 1fr, auto;
+    
+}
+header{
+    grid-area: header;
+    width: 100%;
+    max-height: 300px;
+    overflow: hidden;
+    position: relative;
+}
+.carousel-inner {
+  display: flex;
+  width: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-item {
+  width: 100%;
+  display: none; 
+}
+
+.carousel-item.active {
+  display: block;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+
+}
+main{
+    grid-area: main;
+    padding: 20px;
+}
+footer{
+    grid-area: footer;
+    text-align: center; 
+    color: aliceblue;
+    padding: 15px;
+    background-color: rgb(158, 140, 175);
+}
+
+h1{
+    font-family: 'Parisienne';
+    font-size: 44px;
+    text-align: center;
+    color: rgb(72, 31, 72);
+    overflow: hidden; 
+    border-right: .15em solid orange; 
+    white-space: nowrap; 
+    margin: 0 auto; 
+    letter-spacing: .15em; 
+    animation: 
+        typewriter 5s steps(50) 1s 1 normal both, 
+        blinkingCursor 500ms steps(50) infinite normal;
+
+}
+
+@keyframes typewriter {
+  from { width: 0; }
+  to { width: 100%; }
+}
+@keyframes blinkingCursor{
+  from { border-right-color: rgba(255,255,255,.75); }
+  to { border-right-color: transparent; }
+}
+
+h2{
+    font-family: 'Zalando sans';
+}
+
+p{
+    font-family: 'Zalando sans';
+    
+}
+.contenedor-cajas{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 10px;
+}
+.caja{
+    background-color: antiquewhite;
+    border-radius: 12px;
+    margin: 5px;
+    padding: 10px;
+    text-align: justify;
+}
+.img-cajita{
+    width: 350px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.img-cajita img{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    object-fit: cover;
+}
+@media (max-width:900px) {
+    .img-cajita{
+    width: 250px;
+    height: 150px;}
+}
+@media (max-width:600px) {
+    .img-cajita{
+    width: 200px;
+    height: 100px;}
+}
+@media (max-width:300px) {
+    .img-cajita{
+    width: 150px;
+    height: 50px;}
+}
+#redes ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#redes li a{
+    color: blueviolet;
+    font-size: 24px;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+label{
+    margin: 15px 0;
+}
+input{
+    margin: 10px 0;
+}
+input[type="submit"]{
+    font-size: 16px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
